@@ -89,9 +89,9 @@ export default function App() {
       }));
 
       // Refetch the count to ensure consistency
-      setTimeout(() => {
-        fetchLikeCountAndStatus();
-      }, 500); // Small delay to allow Kafka processing
+      // setTimeout(() => {
+      //   fetchLikeCountAndStatus();
+      // }, 500); // Small delay to allow Kafka processing
     } catch (error) {
       console.error("Error liking post:", error);
       // Revert to previous state on error

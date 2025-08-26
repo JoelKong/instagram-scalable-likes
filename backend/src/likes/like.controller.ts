@@ -31,8 +31,7 @@ export class LikeController {
   @Post()
   @ApiOperation({
     summary: 'Toggle like/unlike for a post',
-    description:
-      'Increments Redis counter immediately and queues database write via Kafka for eventual consistency',
+    description: 'queues database write via Kafka for eventual consistency',
   })
   @ApiBody({ type: LikeRequestDto })
   @ApiResponse({
